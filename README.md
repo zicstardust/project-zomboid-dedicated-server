@@ -59,9 +59,10 @@ services:
 | Value | Description |
 | :----: | --- |
 | `stable`, `42` | Last Stable Server |
-| `unstable` | Last Unstable Server |
-| `42.19` | Legacy Unstable 42.19 build Server |
-| `41`  | Legacy Stable 41 build Server |
+| `unstable`, `pre-release` | Last Unstable/Pre Release Server |
+| `42.21` | Temporary fall-back |
+| `42.19` | Build 42.19.2 |
+| `41`  | Build 41.78.21 |
 
 ## Supported server languages
 | Value | Language name |

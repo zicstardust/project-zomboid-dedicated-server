@@ -7,12 +7,14 @@ set -e
 mountpoint /cache &> /dev/null || DISABLE_CACHE="true"
 
 
-if [ "$BUILD" == "42.19" ]; then
-    BRANCHE="42.19"
-elif [ "$BUILD" == "stable" ] || [ "$BUILD" == "42" ]; then
+if [ "$BUILD" == "stable" ] || [ "$BUILD" == "42" ]; then
     BRANCHE="public"
-elif [ "$BUILD" == "unstable" ]; then
-    BRANCHE="unstable"
+elif [ "$BUILD" == "42.21" ]; then
+    BRANCHE="42.21"
+elif [ "$BUILD" == "42.19" ]; then
+    BRANCHE="42.19"
+elif [ "$BUILD" == "unstable" ] || [ "$BUILD" == "pre-release" ]; then
+    BRANCHE="pre-release"
 elif [ "$BUILD" == "41" ]; then
     BRANCHE="legacy41"
 else
