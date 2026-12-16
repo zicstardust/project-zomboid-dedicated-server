@@ -58,11 +58,8 @@ services:
 
 | Value | Description |
 | :----: | --- |
-| `stable`, `42` | Last Stable Server |
-| `unstable`, `pre-release` | Last Unstable/Pre Release Server |
-| `42.21` | Temporary fall-back |
-| `42.19` | Build 42.19.2 |
-| `41`  | Build 41.78.21 |
+| `stable`, `42` | Stable Server |
+| `unstable`, `pre-release` | Pre-release testing |
 
 ## Supported server languages
 | Value | Language name |
